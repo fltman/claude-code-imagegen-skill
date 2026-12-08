@@ -56,7 +56,7 @@ def get_image_mime_type(image_path: str) -> str:
     return mime_types.get(ext, "image/jpeg")
 
 
-def generate_from_text(prompt: str, output_path: str, model: str = "google/gemini-3-pro-image-preview") -> bool:
+def generate_from_text(prompt: str, output_path: str, model: str = "google/gemini-nano-banana-3") -> bool:
     """Generate an image from a text prompt."""
     client = get_client()
     
@@ -75,7 +75,7 @@ def generate_from_text(prompt: str, output_path: str, model: str = "google/gemin
     return extract_and_save_image(response, output_path)
 
 
-def generate_from_image(input_image: str, prompt: str, output_path: str, model: str = "google/gemini-3-pro-image-preview") -> bool:
+def generate_from_image(input_image: str, prompt: str, output_path: str, model: str = "google/gemini-nano-banana-3") -> bool:
     """Generate an image based on an input image and prompt."""
     client = get_client()
     
@@ -183,8 +183,8 @@ Environment:
     )
     parser.add_argument(
         "--model", "-m",
-        default="google/gemini-3-pro-image-preview",
-        help="Model to use (default: google/gemini-3-pro-image-preview)"
+        default="google/gemini-nano-banana-3",
+        help="Model to use (default: google/gemini-nano-banana-3)"
     )
     
     args = parser.parse_args()

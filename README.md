@@ -34,7 +34,7 @@ python skills/gemini-imagegen/scripts/generate_image.py \
   --input photo.jpg --prompt "Transform into a watercolor painting style" --output watercolor.png
 ```
 
-Arguments: `--prompt/-p` (required), `--output/-o`, `--input/-i`, `--model/-m` (default `google/gemini-3-pro-image-preview`).
+Arguments: `--prompt/-p` (required), `--output/-o`, `--input/-i`, `--model/-m` (default `google/gemini-nano-banana-3`).
 
 To use it inside Claude Code, copy `skills/gemini-imagegen/` into `~/.claude/skills/` and `agents/image-creator.md` into `~/.claude/agents/`.
 

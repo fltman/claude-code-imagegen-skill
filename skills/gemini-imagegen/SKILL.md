@@ -53,7 +53,7 @@ python scripts/generate_image.py --input photo.jpg --prompt "Transform into a wa
 | `--prompt` | `-p` | Yes | Text description of the desired image |
 | `--output` | `-o` | No | Output file path (default: `generated_image.png`) |
 | `--input` | `-i` | No | Input image for image-to-image mode |
-| `--model` | `-m` | No | Model ID (default: `google/gemini-3-pro-image-preview`) |
+| `--model` | `-m` | No | Model ID (default: `google/gemini-nano-banana-3`) |
 
 ## Prompt Tips
 
